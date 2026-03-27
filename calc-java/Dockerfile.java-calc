@@ -1,0 +1,5 @@
+FROM openjdk:11-jre-slim
+WORKDIR /app
+COPY calc.java .
+RUN javac calc.java
+CMD ["java", "calc"]
